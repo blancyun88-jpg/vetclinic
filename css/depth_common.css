@@ -1,0 +1,30 @@
+
+
+/* main */
+main { position:relative; background:#444; padding-top:5.5rem; background-position:50% 40%; background-size:cover; background-repeat:no-repeat; margin-bottom:2rem;}
+main.depth01 { background-image:url('../img/bg_main_002.jpg'); }
+
+main .view_area { height:35vh; display:flex; justify-content:center; align-items:center;}
+main .view_area .txt_box { text-align:center; color:#fff; }
+main .view_area .txt_box h1 { font-size:2.2rem; font-weight:500; }
+main .view_area .txt_box h3 { font-size:1.05rem; font-weight:400; margin-top:0.5rem; }
+
+main .depth { position:absolute; transform:translateX(-50%);
+	bottom:-1.5rem; left:50%; width:75rem; max-width:95%; background:#fff;
+	box-shadow:0 0.0625rem 0.625rem rgba(0,0,0,.1); border-radius:3rem; }
+main .depth ul { display:flex; justify-content:space-around; }
+main .depth ul li { text-align:center; padding:0.85rem 0; font-size:1rem; cursor:pointer; }
+main .depth ul li a { color:inherit; text-decoration:none; display:block; width:100%; height:100%; }
+main .depth ul li.active { font-weight:500; color:var(--main-color02); border-bottom:1px solid var(--main-color02) }
+
+@media (max-width:64rem){
+main { padding-top:0; margin-bottom:1.5rem; }
+main .view_area { height:28vh; display:flex; justify-content:center; align-items:center; }
+main .view_area .txt_box h1 { font-size:1.8rem; font-weight:500; }
+main .view_area .txt_box h3 { font-size:1rem; font-weight:400; margin-top:0.35rem; }
+}
+
+@media (max-width:48rem){
+	main .depth { display:none; }
+	main { margin-bottom:0; }
+}

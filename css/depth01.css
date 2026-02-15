@@ -1,0 +1,58 @@
+@charset "utf-8"; 
+ 
+@import url('depth_common.css');
+
+/* view_wrap */
+.view_wrap { position:relative; height:285px; padding-left:305px; overflow:hidden; }
+.view_wrap .v_box { position:absolute; top:0; left:0; width:285px; height:285px; background-color:var(--main-color01); }
+.view_wrap .v_box .tit { padding:30px 40px; color:#fff; font-size:32px; line-height:140%; font-weight:normal;  }
+.view_wrap .v_box .tit strong { font-weight:bold; }
+.view_wrap .v_box .v_control { position:absolute; bottom:0; right:0; overflow:hidden; }
+.view_wrap .v_box .v_control button { float:left; display:block; width:60px; height:60px; text-indent:-999em; border:none; outline:0; background-color:var(--main-color02); background-repeat:no-repeat; background-position:50% 50%; background-size:12px auto; overflow:hidden; }
+.view_wrap .v_box .v_control button:hover { background-color:var(--main-color03); }
+.view_wrap .v_box .v_control button.btn_prev { right:61px; margin-right:1px; background-image:url('http://www.chefhouse.kr/images/ico/arr_intro_prev.png'); }
+.view_wrap .v_box .v_control button.btn_next { right:0; background-image:url('http://www.chefhouse.kr/images/ico/arr_intro_next.png'); }
+.view_wrap .v_cont { overflow:hidden; }
+.view_wrap .v_cont .v_slide { margin:0; overflow:hidden; }
+.view_wrap .v_cont .v_slide:after { content:""; display:block; clear:both; }
+.view_wrap .v_cont .v_slide .sec { float:left; width:285px; margin-right:20px; }
+.view_wrap .v_cont .v_slide .sec a { position:relative; display:block; outline:0; }
+.view_wrap .v_cont .v_slide .sec a:before { content:""; display:block; padding-top:100%; }
+.view_wrap .v_cont .v_slide .sec a .thumb { display:block; position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; overflow:hidden; }
+.view_wrap .v_cont .v_slide .sec a .thumb img { position:absolute; top:0; left:0; width:100%; height:100%; /* -webkit-transform:translate(-50%,-50%); -ms-transform:translate(-50%,-50%); transform:translate(-50%,-50%); */ transition:.5s transform ease; }
+.view_wrap .v_cont .v_slide .sec a .tit { position:absolute; left:0; bottom:0; right:0; width:100%; height:60px; line-height:60px; padding:0 20px; color:#fff; font-size:18px; font-weight:400; letter-spacing:-0.3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; background-color:rgba(0, 0, 0, .5); }
+.view_wrap .v_cont .v_slide .slick-track { margin-left:0; right:0; }
+
+
+@media (min-width:1024px){ 
+.view_wrap .v_cont .v_slide .sec a:hover .thumb img { transform:scale(1.08) rotate(.1deg); }
+ }
+
+@media (max-width:1280px){ 
+.view_wrap { height:250px; padding-left:270px; }
+.view_wrap .v_box { width:250px; height:250px; }
+.view_wrap .v_box .tit { padding:30px 30px; font-size:28px; }
+.view_wrap .v_cont .v_slide .sec { width:250px; }
+ }
+
+@media (max-width:1023px){ 
+.view_wrap { height:auto; }
+.view_wrap .v_box .v_control button { width:50px; height:50px; }
+ }
+
+@media (max-width:767px){ 
+.view_wrap { padding-left:160px; }
+.view_wrap .v_box { width:150px; height:150px; }
+.view_wrap .v_box .tit { padding:20px 20px; font-size:18px; }
+.view_wrap .v_box .v_control button { width:40px; height:40px; background-size:10px auto; }
+.view_wrap .v_cont .v_slide .sec { width:150px; margin-right:10px; }
+.view_wrap .v_cont .v_slide .sec a .tit { height:35px; line-height:35px; padding:0 10px; font-size:13px; }
+ }
+
+@media (max-width:320px){ 
+.view_wrap { padding-left:140px; }
+.view_wrap .v_box { width:130px; height:130px; }
+.view_wrap .v_box .tit { padding:15px 15px; font-size:16px; }
+.view_wrap .v_cont .v_slide .sec { width:130px; }
+.view_wrap .v_cont .v_slide .sec a .tit { font-size:12px; }
+ }
